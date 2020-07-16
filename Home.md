@@ -8,7 +8,7 @@
 </body>
 </html>
 
-#Índice
+<h1>Índice </h1>
 - Cómo instalar LobbySystem
 - Usando LobbySystem
 - Archivo de Configuración
