@@ -9,6 +9,9 @@
 </html>
 
 <h1>Índice </h1>
+<nav>
+<li> asdasd </li>
+</nav>
 - Cómo instalar LobbySystem
 - Usando LobbySystem
 - Archivo de Configuración
