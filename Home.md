@@ -10,12 +10,11 @@
 
 <h1>Índice </h1>
 <nav>
-<li> asdasd </li>
+<li>Cómo instalar LobbySystem</li>
+<li>Usando LobbySystem</li>
+<li>Archivo de Configuración</li>
+<li>Archivo de Mensajes</li>
+<li>Comandos y permisos</li>
+<li>Preguntas Frecuentes</li>
+<li>Reportar un error</li>
 </nav>
-- Cómo instalar LobbySystem
-- Usando LobbySystem
-- Archivo de Configuración
-- Archivo de mensajes
-- Comandos y permisos
-- Preguntas Frecuentes
-- Reportar un error
