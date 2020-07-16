@@ -7,3 +7,12 @@
 <p>Bienvenido a la wiki de Lobby System, aquí puedes conocer a detalle este plugin, sus funciones, instalación y uso.</p>
 </body>
 </html>
+
+##Índice
+- Cómo instalar LobbySystem
+- Usando LobbySystem
+- Archivo de Configuración
+- Archivo de mensajes
+- Comandos y permisos
+- Preguntas Frecuentes
+- Reportar un error
