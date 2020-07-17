@@ -6,8 +6,11 @@ Para poder compilar el plugin debes cumplir con los siguientes requerimientos:
  * **Java 8**
  ### Pasos a seguir: 
 `git clone https://github.com/ObedMz/ObedMz.github.io.git`
+
 `cd LobbySystem`
+
 `mvn clean install`
+
 
 Una vez ejecutado el comando, encontrarás el **.jar** en el directorio **/target** de la misma carpeta.
 
@@ -16,6 +19,7 @@ Si lo que buscas es ir directo al grano, puedes descargar la ultima versión del
 
 # Integrando al servidor
 
-Una vez obtenido el .jar del plugin, debes agregarlo a la carpeta **/plugins** del servidor **BungeeCord**
+Una vez obtenido el .jar del plugin, debes agregarlo a la carpeta **/plugins** del servidor **BungeeCord**.
+
 A continuación procede a iniciar el servidor.
 
