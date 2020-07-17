@@ -43,8 +43,8 @@ Lobby System tiene la opción de transportarlos a todos a una lobby que tú elij
 donde **target** es el nombre del servidor del cual los usuarios serán removidos y **target2** es la lobby a donde irán. 
 
 Nota:
-  Se requiere el permiso **lobby.transport**
-  Recuerda que solo podrás usar servidores que estén agregados en la lista de lobbys, puedes ayudarte usando **/lobbylist**
+*   Se requiere el permiso **lobby.transport**
+*   Recuerda que solo podrás usar servidores que estén agregados en la lista de lobbys, puedes ayudarte usando **/lobbylist**
 
 
 ## /Lobby
@@ -66,7 +66,7 @@ Lobby System es un plugin que tiene funciones que por defecto actualiza los arch
 te permite reiniciar el plugin sin necesidad de apagar el servidor, únicamente ejecutando el comando **/lobbyreload**
 
 Nota:
- Requiere el permiso **lobby.reload**
+*  Requiere el permiso **lobby.reload**
 
 
 
