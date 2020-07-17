@@ -14,6 +14,5 @@
 * [Usando Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
 * [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n)
 * [Archivo de Mensajes](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Mensajes)
-* Comandos y permisos
-* Preguntas Frecuentes
-* Reportar un error
+* [Comandos y Permisos](https://github.com/ObedMz/LobbySystem/wiki/Comandos-&-Permisos)
+* [Reportar un error & Soporte](https://github.com/ObedMz/LobbySystem/wiki/Reportar-un-Problema-&-Soporte)
