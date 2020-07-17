@@ -5,11 +5,10 @@ Para poder compilar el plugin debes cumplir con los siguientes requerimientos:
  * **Tener instalado Maven**
  * **Java 8**
  ### Pasos a seguir: 
-`git clone https://github.com/ObedMz/ObedMz.github.io.git`
-
-`cd LobbySystem`
-
-`mvn clean install`
+```bash 
+git clone https://github.com/ObedMz/ObedMz.github.io.git
+cd LobbySystem
+mvn clean install```
 
 
 Una vez ejecutado el comando, encontrarás el **.jar** en el directorio **/target** de la misma carpeta.
