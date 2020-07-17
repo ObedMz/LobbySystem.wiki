@@ -54,7 +54,7 @@ ver acerca de esto en > [Archivo de Configuración](https://github.com/ObedMz/Lo
 
 * Comando por defecto **/lobby**
 * Permiso por defecto: **lobby.use**
-* Aliases: * /hub /leave
+* Aliases:  **/hub /leave**
 
 Nota:
  * Recuerda que los usuarios deben tener el permiso que hayas establecido en la config del plugin.
