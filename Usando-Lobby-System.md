@@ -39,7 +39,7 @@ Nota:
 ## Transportando Usuarios
 
 En el caso de que requieras transportar a todos los usuarios de una lobby sin necesidad de kickearlos de la network,
-Lobby System te da la opción de transportarlos a todos a una lobby que tú elijas usando el comando /lobbytransport (target) (target2)
+Lobby System te da la opción de transportarlos a todos a una lobby que tú elijas usando el comando **/lobbytransport (target) (target2)**
 donde **target ** es el nombre del servidor del cual los usuarios serán removidos y **target2** es la lobby a donde irán. 
 
 Nota:
