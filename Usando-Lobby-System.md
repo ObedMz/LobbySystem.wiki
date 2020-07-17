@@ -59,6 +59,16 @@ ver acerca de esto en > [Archivo de Configuración](https://github.com/ObedMz/Lo
 Nota:
  * Recuerda que los usuarios deben tener el permiso que hayas establecido en la config del plugin.
 
+## Servidores denegados
+En el caso de que requieras que los usuarios no puedan ejecutar el comando de /lobby en algún servidor en especial
+como el servidor de Auth, este plugin te da la opción de configurar en qué servidores no puedes usar el comando.
+Para hacerlo debes ir a la config.yml del plugin y en la sección de servers_denied agrega a la lista el nombre del servidor.
+Luego de eso puedes ir al servidor y ejecutar el comando **/lobbyreload**
+
+Nota:
+* Visita [Archivo de Configuración](https://github.com/Gamerexde/HideMyPlugins/wiki/Config-File) para más información.
+
+
 
 ## Lobby Reload
 
