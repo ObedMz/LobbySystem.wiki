@@ -1,7 +1,5 @@
 ## Índice
-
 ***
-
 ➤ [Inicio](https://github.com/ObedMz/LobbySystem/wiki)
 
 ➤ [Instalación](https://github.com/ObedMz/LobbySystem/wiki/Como-instalar-Lobby-System)
