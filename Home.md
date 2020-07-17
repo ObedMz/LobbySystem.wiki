@@ -12,7 +12,7 @@
 
 * [Cómo instalar Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Como-instalar-Lobby-System)
 * [Usando Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
-* [Archivo de Configuración](https://github.com/Gamerexde/HideMyPlugins/wiki/Config-File)
+* [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n)
 * Archivo de Mensajes
 * Comandos y permisos
 * Preguntas Frecuentes
