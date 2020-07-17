@@ -1,6 +1,6 @@
 # Cómo usar el plugin
 
-A continuación te presento una guía a detalle sobre como usar el plugin.
+A continuación te presento una guía detallada con los pasos a seguir para el correcto uso de este plugin.
 
 ## Estableciendo una Lobby
 
