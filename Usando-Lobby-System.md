@@ -50,7 +50,7 @@ Nota:
 ## /Lobby
 
 Para que los usuarios puedan viajar entre lobbys, Lobby System te brinda la opción de poder personalizar el comando, el permiso y los aliases de este mismo, también incluye una cuenta regresiva, la cual puede ser desactivada si lo desea.
-ver acerca de esto en > [Archivo de Configuración](https://github.com)
+ver acerca de esto en > [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n)
 
 * Comando por defecto **/lobby**
 * Permiso por defecto: **lobby.use**
