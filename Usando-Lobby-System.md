@@ -66,7 +66,7 @@ Para hacerlo debes ir a la config.yml del plugin y en la sección de servers_den
 Luego de eso puedes ir al servidor y ejecutar el comando **/lobbyreload**
 
 Nota:
-* Visita [Archivo de Configuración](https://github.com/Gamerexde/HideMyPlugins/wiki/Config-File) para más información.
+* Visita [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n) para más información.
 
 
 
