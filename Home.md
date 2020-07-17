@@ -11,7 +11,7 @@
 <h1>Índice </h1>
 
 * [Cómo instalar Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Como-instalar-Lobby-System)
-* Usando LobbySystem
+* [Usando Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
 * Archivo de Configuración
 * Archivo de Mensajes
 * Comandos y permisos
