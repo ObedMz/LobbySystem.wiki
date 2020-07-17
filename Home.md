@@ -9,12 +9,11 @@
 </html>
 
 <h1>Índice </h1>
-<nav>
-<li>Cómo instalar LobbySystem</li>
-<li>Usando LobbySystem</li>
-<li>Archivo de Configuración</li>
-<li>Archivo de Mensajes</li>
-<li>Comandos y permisos</li>
-<li>Preguntas Frecuentes</li>
-<li>Reportar un error</li>
-</nav>
+
+* [Cómo instalar Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Como-instalar-Lobby-System)
+* Usando LobbySystem
+* Archivo de Configuración
+* Archivo de Mensajes
+* Comandos y permisos
+* Preguntas Frecuentes
+* Reportar un error
