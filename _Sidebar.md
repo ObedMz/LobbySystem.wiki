@@ -12,4 +12,4 @@
 
 ➤ [Archivo de Mensajes](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Mensajes)
 
-➤ [Reportar && Soporte](https://github.com/ObedMz/LobbySystem/wiki/Reportar-un-Problema-&-Soporte)
+➤ [Reportar & Soporte](https://github.com/ObedMz/LobbySystem/wiki/Reportar-un-Problema-&-Soporte)
