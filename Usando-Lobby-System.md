@@ -9,6 +9,11 @@ que desees establecer como lobby, una vez en el servidor, deberás ejecutar el c
 
 La segunda opción para establecer una lobby, es agregando el nombre del servidor en el config.yml.
 Recuerda que debe figurar el mismo nombre que está en el archivo config.yml del servidor BungeeCord.
+```yml
+config:
+  lobbys:
+   - "server"
+```
 
 
 Nota:
@@ -52,9 +57,17 @@ Nota:
 Para que los usuarios puedan viajar entre lobbys, Lobby System te brinda la opción de poder personalizar el comando, el permiso y los aliases de este mismo, también incluye una cuenta regresiva, la cual puede ser desactivada si lo desea.
 ver acerca de esto en > [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n)
 
-* Comando por defecto **/lobby**
-* Permiso por defecto: **lobby.use**
-* Aliases:  **/hub /leave**
+```yml
+config:
+  commands:
+    lobby:
+      command: "lobby"
+      permission: "lobby.use"
+      aliases:
+        - "hub"
+        - "leave"
+
+```
 
 Nota:
  * Recuerda que los usuarios deben tener el permiso que hayas establecido en la config del plugin.
@@ -65,8 +78,14 @@ como el servidor de Auth, este plugin te da la opción de configurar en qué ser
 Para hacerlo debes ir a la config.yml del plugin y en la sección de **servers_denied** agrega a la lista el nombre del servidor.
 Luego de eso puedes ir al servidor y ejecutar el comando **/lobbyreload**
 
-Nota:
-* Visita [Archivo de Configuración](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n) para más información.
+```yml
+config:
+  commands:
+    lobby:
+     denied_servers:
+       - "Authserver"
+
+```
 
 
 
