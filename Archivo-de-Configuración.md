@@ -4,6 +4,11 @@ config:
   countdown: true
   #el valor de "time" es el tiempo que demorará el jugador en ser teletransportado, solo si la cuenta regresiva está habilitada_
   time: 3
+  ## tp_mode:
+  #You can set the tp_mode between: "random" , "lessplayers"
+  #random: Players will be teleported randomly to any lobby.
+  #lessplayers: Players will be teleported to the lobby with less players on the server.
+  tp_mode: "lessplayers"
   #En esta lista puedes agregar los servidores que se deseen usar como lobby_
   lobbys:
   commands:
