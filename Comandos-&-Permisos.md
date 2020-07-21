@@ -11,6 +11,12 @@
  > Transporta a todos los jugadores de una lobby a otra
 * **/lobbyreload**
  > Reinicia la configuración del plugin.
+* **/lobbytp (player)**
+ > Transporta al jugador a la lobby en la que te encuentras o a una random.
+* **/lobbyserver (server)**
+ > Te transporta a una lobby en especifica.
+* **/lobbymode (mode)**
+ > Especifica el modo de transporte para las lobbys.
 
 
 # Permisos
@@ -26,3 +32,11 @@
  > Permite usar el comando /lobbytransport
 * **lobby.reload**
  > Permite usar el comando /lobbyreload
+* **lobby.mode**
+ > Permite usar el comando /lobbymode
+* **lobby.server**
+ > Permite usar el comando /lobbyserver
+* **lobby.tp**
+ > Permite usar el comando /lobbytp
+
+
