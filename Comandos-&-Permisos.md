@@ -20,6 +20,8 @@
 
 
 # Permisos
+* **lobby.***
+ > Permite usar todos los comandos admin
 * **lobby.use**
  > Permite usar el comando /lobby (Personalizable)
 * **lobby.create**
