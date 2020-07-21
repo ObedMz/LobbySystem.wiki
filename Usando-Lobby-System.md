@@ -97,6 +97,44 @@ te permite reiniciar el plugin sin necesidad de apagar el servidor, únicamente 
 Nota:
 *  Requiere el permiso **lobby.reload**
 
+## Lobby TP
+
+Con el comando **/lobbytp (player)** puedes hacer que el jugador sea transportado al lobby en el que te encuentras, si no te encuentras en un lobby el jugador será transportado de manera random a una y posteriormente te enviará un mensaje al lobby en el que transportado.
+
+Nota:
+*  Requiere el permiso **lobby.tp**
+
+## Lobby server
+
+Si tienes la necesidad de transportarte a una lobby en especifico, lobby system te permite hacerlo mediante el comando **/lobbyserver (server)**
+
+Nota:
+*  Requiere el permiso **lobby.server**
+
+
+## Lobby Mode
+
+Lobby System trae consigo modos de transporte a servidores de dos maneras:
+### Random
+ * Si el transporte random está activado, el jugador será transportado de manera aleatoria a cualquiera de las lobbys.
+
+### LessPlayers
+* Si este modo está activado, el servidor podrá detectar cual es la lobby con menos jugadores y transportar al jugador a ella.
+
+
+Para activar alguno de estos modos puedes usar el comando **/lobbymode (mode)**
+
+Nota:
+
+* Requiere el permiso **lobby.mode**
+
+
+     
+
+
+
+
+
 
 
 
