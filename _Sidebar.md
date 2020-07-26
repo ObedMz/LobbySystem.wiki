@@ -13,3 +13,22 @@
 ➤ [Archivo de Mensajes](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Mensajes)
 
 ➤ [Reportar & Soporte](https://github.com/ObedMz/LobbySystem/wiki/Reportar-un-Problema-&-Soporte)
+
+
+## Index
+***
+➤ [Home](https://github.com/ObedMz/LobbySystem/wiki)
+
+➤ [Instalation](https://github.com/ObedMz/LobbySystem/wiki/How-to-install)
+
+➤ [How to use](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
+
+➤ [Commands & Permissions](https://github.com/ObedMz/LobbySystem/wiki/Comandos-&-Permisos)
+
+➤ [Config File](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
+
+➤ [Message File](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
+
+➤ [Get Support](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
+
+
