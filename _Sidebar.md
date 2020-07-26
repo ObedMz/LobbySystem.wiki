@@ -25,11 +25,11 @@
 
 ➤ [Instalation](https://github.com/ObedMz/LobbySystem/wiki/How-to-install)
 
-➤ [How to use](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
+➤ [How to use](https://github.com/ObedMz/LobbySystem/wiki/How-to-use/_edit)
 
 ➤ [Commands & Permissions](https://github.com/ObedMz/LobbySystem/wiki/Comandos-&-Permisos)
 
-➤ [Config File](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
+➤ [Config File](https://github.com/ObedMz/LobbySystem/wiki/Config-File)
 
 ➤ [Message File](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
 
