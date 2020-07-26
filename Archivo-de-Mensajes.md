@@ -1,45 +1,44 @@
 ```yml
 
 message:
-  nopermission: "&cSorry, you dont have permission to do this."
+  nopermission: "&cNo tienes permisos para ejecutar este comando."
   prefix: "&6[Lobby] "
   lobby:
-    denied: "&cYou can't execute commands here."
-    tp: "&aYou has been teleport to the lobby."
-    error: "&cThere isnt any lobbys yet."
-    create: "&aLobby added correctly."
-    islobby: "&cThis server is also a lobby"
-    already: "&cYou are connected to the lobby."
-    reload: "&aConfig reloaded correctly."
+    denied: "&cNo puedes usar este comando aqui."
+    tp: "&aHas sido transportado a la lobby correctamente."
+    error: "&cNo hay ninguna lobby establecida."
+    create: "&aLobby agregada correctamente."
+    islobby: "&cEste servidor ya esta establecido como lobby"
+    already: "&cYa estas conectado a este servidor."
+    reload: "&aConfiguracion recargada correctamente"
     remove:
-      message: " &aLobby deleted correctly."
-      arguments: "&cNot enough arguments, use /lobbyremove <lobby>"
-      error: "&cThis server is not a lobby"
-    waiting: "&aTeleporting to the lobby in %time% seconds."
-    cancel: "&cYou've cancel the teleport."
+      message: " &aLobby eliminada correctamente."
+      arguments: "&cFaltan argumentos, usa /lobbyremove <lobby>"
+      error: "&cEse servidor no existe o no es una lobby"
+    waiting: "&aTeletransportando a la lobby en %time% segundos."
+    cancel: "&cHas cancelado el teleporte."
     transport:
-      sucess: "&a%target_amount% players of %target% have been teleported to %objetive%"
-      equals: "&cYou can use the same lobby"
-      error: "&cThe server %server% is not a lobby."
-      arguments: "&cUse /lobbytransport <server> <server>"
+      sucess: "&a%target_amount% jugadores de %target% fueron transportados a %objetive%"
+      equals: "&cLos servidores no pueden ser iguales"
+      error: "&cEl servidor %server% no esta establecido como lobby."
+      arguments: "&cUsa /lobbytransport <server> <server>"
     list:
       header: "&6&m==================="
       message: "&6%lobby%  - %amount% players"
       footer: "&6====================="
     server:
-      sucess: "&aYou joined to the lobby %server%"
-      error: "&cThis server is not a lobby"
-      arguments: "&cUse /lobbyserver <server>"
+      sucess: "&aHas ingresado a la lobby %server%"
+      error: "&cEse servidor no está establecido como lobby"
+      arguments: "&cUsa /lobbyserver <server>"
     teleport:
-      sucess: "&aThe player %player% has been teleport to the lobby: %server%"
-      player: "&aYou have been teleport to the lobby by a staff."
-      error: "&cThis player is not on the server"
-      arguments: "&cUse /lobbytp <player>"
+      sucess: "&aEl jugador %player% ha sido transportado a la lobby: %server%"
+      player: "&aUn admin te ha transportado a la lobby."
+      error: "&cEl jugador no está conectado"
+      arguments: "&cUsa /lobbytp <player>"
     mode:
-      arguments: "&cUse /lobbymode <mode>"
-      sucess: "&aTeleport mode change to: %mode%"
+      arguments: "&cUsa /lobbymode <mode>"
+      sucess: "&aEl modo de transporte ha cambiado a: %mode%"
     delay:
-      message: "&cWait a few seconds to execute this command."
-
+      message: "&cEspera unos segundos para ejecutar este comando."
 
 ```
