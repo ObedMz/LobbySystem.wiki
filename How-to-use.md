@@ -56,7 +56,7 @@ Users can transport between lobbys.
 
 However, you can customize how they will be transported with LobbySystem.
 You can change the permission, the command itself, the aliases, cooldown and delay.
-Want to know more about it? Check > [Config File (Spanish)](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Configuraci%C3%B3n)
+Want to know more about it? Check > [Config File (English)](https://github.com/ObedMz/LobbySystem/wiki/Config-File)
 
 ```yml
 config:
