@@ -1,7 +1,7 @@
 <html>
 <body>
 <center>
-<img src="https://i.ibb.co/G3z2TKS/lobby-Banner.png"></img>
+<img src="https://proxy.spigotmc.org/65e26f5120b1bfb3e2b79f0730e4902d406569ae?url=https%3A%2F%2Fi.ibb.co%2F94s6rH1%2Fbanner.png"></img>
 </center>
 
 ***
