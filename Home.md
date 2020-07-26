@@ -28,6 +28,6 @@
 * [Config File](https://github.com/ObedMz/LobbySystem/wiki/Config-File)
 * [Message File](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
 * [Commands and Permissions](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
-* [Reportar un error & Soporte](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
+* [Get Support](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
 
 
