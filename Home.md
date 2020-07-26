@@ -24,7 +24,7 @@
 <h1>Index </h1>
 
 * [How to install Lobby System](https://github.com/ObedMz/LobbySystem/wiki/How-to-install)
-* [Usando Lobby System](https://github.com/ObedMz/LobbySystem/wiki/Usando-Lobby-System)
+* [Usando Lobby System](https://github.com/ObedMz/LobbySystem/wiki/How-to-use)
 * [Config File](https://github.com/ObedMz/LobbySystem/wiki/Config-File)
 * [Message File](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
 * [Commands and Permissions](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
