@@ -8,4 +8,4 @@ y crear un nuevo reporte el cual será atendido a la brevedad posible.
 # Soporte
 
 Si necesitas instrucciones, reportar errores, pedir cambios adicionales o ponerte en contacto conmigo,
-puedes unirte a mi servidor de discord haciendo click [Aquí](https://discord.gg/j2QgfXc)
+puedes unirte a mi servidor de discord haciendo click [Aquí](https://discord.gg/VRQaPhK)
