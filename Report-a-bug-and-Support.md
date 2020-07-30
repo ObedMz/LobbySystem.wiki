@@ -8,4 +8,4 @@ and create one, I will respond as soon as possible.
 # Support
 
 If you need instructions, report errors, request additional changes or contact me,
-you can join my discord server by clicking [Aquí](https://discord.gg/j2QgfXc)
+you can join my discord server by clicking [Aquí](https://discord.com/invite/VRQaPhK)
