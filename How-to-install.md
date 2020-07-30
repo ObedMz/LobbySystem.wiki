@@ -7,7 +7,7 @@ To compile the source code of the plugin, you'll need these requeriments:
  * **Java 8**
  ### Steps: 
 ```bash 
-git clone https://github.com/ObedMz/ObedMz.github.io.git
+git clone https://github.com/ObedMz/LobbySystem.git
 cd LobbySystem
 mvn clean install
 ```
