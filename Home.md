@@ -30,4 +30,10 @@
 * [Commands and Permissions](https://github.com/ObedMz/LobbySystem/wiki/Commands-and-Permissions)
 * [Get Support](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
 
+<h1>translations </h1>
 
+* [Spanish](https://github.com/ObedMz/LobbySystem/wiki/Archivo-de-Mensajes)
+
+* [English](https://github.com/ObedMz/LobbySystem/wiki/Message-File)
+
+* [French](https://github.com/ObedMz/LobbySystem/wiki/French-Message-File)
