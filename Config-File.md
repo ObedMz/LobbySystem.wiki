@@ -21,7 +21,7 @@ config:
       command: "lobby"
       permission: "lobby.use"
       aliases:
-       - "hub"
+        - "hub"
         - "leave"
       #List of denied servers where the players can't execute the command
       denied_servers:
