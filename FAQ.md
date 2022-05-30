@@ -1,5 +1,5 @@
 ## 1. How to set up permissions:
-- Make sure the server is turned off.
+- Make sure the proxy server is turned off (Bungeecord, not spigot).
 - First you must find the **config.yml** file of your bungeecord server **(not the plugin)**, this is located in the server root directory, next to the **bungeecord.jar**
 - Find the key `"permissions"` inside the configuration file.
 
