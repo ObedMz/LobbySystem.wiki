@@ -14,7 +14,7 @@
 
 ➤ [Reportar & Soporte](https://github.com/ObedMz/LobbySystem/wiki/Reportar-un-Problema-&-Soporte)
 
-
+➤ [FAQ](https://github.com/ObedMz/LobbySystem/wiki/FAQ)
 
 
 ***
@@ -35,4 +35,4 @@
 
 ➤ [Get Support](https://github.com/ObedMz/LobbySystem/wiki/Report-a-bug-and-Support)
 
-
+➤ [FAQ](https://github.com/ObedMz/LobbySystem/wiki/FAQ)
